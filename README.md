@@ -5,7 +5,7 @@ This repository contains the "OpenID Federation Contact Roles" specification, an
 ## Builds
 
 The latest editors' draft can be viewed at
-[https://eduperottoni.github.io/contact-roles/main.html](https://eduperottoni.github.io/contact-roles/main.html)
+[https://eduperottoni.github.io/openid-federation-contact-roles/main.html](https://eduperottoni.github.io/openid-federation-contact-roles/main.html)
 
 Branches can be viewed at
 https://eduperottoni.github.io/contact-roles/{BRANCH-NAME}.html
